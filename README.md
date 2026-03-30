@@ -1,4 +1,4 @@
-## Supplementary Materials of ICML2026 Submission7238
+## Supplementary Materials of ICML2026
 
 According to Q3 of Reviewer t8ed, we provide full snapshots of the experiments here.
 
